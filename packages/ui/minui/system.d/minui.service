@@ -1,5 +1,7 @@
 [Unit]
 Description=MinUI integrated launcher and frontend
+# MaxUI modification: order MinUI after the MOSS game-card automount service.
+After=jelos-automount.service
 ConditionPathExists=/var/lock/start.games
 
 [Service]

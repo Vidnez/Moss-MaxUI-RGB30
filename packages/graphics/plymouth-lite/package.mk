@@ -29,3 +29,9 @@ pre_configure_target() {
   rm -rf .${TARGET_NAME}-init
 }
 
+post_makeinstall_target() {
+  # MaxUI modification: install the MaxUI splash used by the Plymouth path.
+  mkdir -p "${INSTALL}/usr/share/plymouth"
+  cp -f "${ROOT}/packages/ui/splash/splash.png" "${INSTALL}/usr/share/plymouth/splash.png"
+}
+

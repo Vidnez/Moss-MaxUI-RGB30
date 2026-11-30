@@ -1,8 +1,9 @@
 #!/bin/sh
+# MaxUI modification: look for MaxUI.zip as the installer/update archive.
 
 PLATFORM="rgb30"
 SDCARD_PATH="/storage/roms"
-UPDATE_PATH="$SDCARD_PATH/MinUI.zip"
+UPDATE_PATH="$SDCARD_PATH/MaxUI.zip"
 SYSTEM_PATH="$SDCARD_PATH/.system"
 IMAGE_PATH="/usr/share/minui"
 LAUNCH_PATH="$SYSTEM_PATH/$PLATFORM/paks/MinUI.pak/launch.sh"
