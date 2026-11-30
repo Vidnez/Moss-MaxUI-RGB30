@@ -2,7 +2,7 @@
 
 MaxUI is an unofficial MOSS-derived firmware for the Powkiddy RGB30. MOSS is a pared-down fork of [JELOS](https://github.com/JustEnoughLinuxOS/distribution); this fork adapts it to serve as the system foundation for MaxUI.
 
-You can [grab the latest version here.](https://github.com/shauninman/Moss/releases)
+You can [grab the latest MaxUI version here.](https://github.com/Vidnez/Moss-MaxUI-RGB30/releases)
 
 ## Why the name change?
 
