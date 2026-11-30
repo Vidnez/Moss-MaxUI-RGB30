@@ -1,6 +1,6 @@
-# Moss
+# MaxUI for RGB30
 
-MinUI OS Subsystem is a pared down fork of [JELOS](https://github.com/JustEnoughLinuxOS/distribution) used as the foundation for [MinUI](https://github.com/shauninman/MinUI) on the RGB30.
+MaxUI is an unofficial MOSS-derived firmware for the Powkiddy RGB30. MOSS is a pared-down fork of [JELOS](https://github.com/JustEnoughLinuxOS/distribution); this fork adapts it to serve as the system foundation for MaxUI.
 
 You can [grab the latest version here.](https://github.com/shauninman/Moss/releases)
 
